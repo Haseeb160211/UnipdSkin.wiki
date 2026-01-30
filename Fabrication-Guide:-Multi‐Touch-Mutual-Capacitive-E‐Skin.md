@@ -7,7 +7,7 @@ This guide outlines the fabrication protocol for creating a flexible, multi-touc
 To replicate this sensor, you will need the following materials:
 
 * **Electrodes:** Insulated Copper Wire (AWG 24). Chosen for flexibility and conductivity.
-* **Substrate/Base:** Thin flexible plastic sheet combined with **Polyester Fiber Foam**. The foam provides compressibility, which is critical for pressure sensitivity.
+* **Substrate/Base:** Thin flexible plastic sheet combined with **Polyester Fiber Foam**. The foam provides a compliant structure, which is critical for conformability and force response.
 * **Dielectric/Adhesion:** Standard PVC electric tape. Acts as both a mechanical fixative and a dielectric insulator between the electrode layers.
 * **Alignment Tool:** A wooden cardboard jig with pre-drilled guide holes (8 mm spacing) to ensure precise wire alignment.
 * **Connectivity:** Dupont female connectors (2.54 mm pitch) for interfacing with the microcontroller.
@@ -62,7 +62,7 @@ Secure the grid and prepare the sensor for removal.
 ### Step 6: Attaching the Foam Layer
 Integrate the compressibility layer to enable pressure sensitivity.
 * Insert the **polyester fiber foam** layer beneath the flexible plastic sheet.
-* **Function:** The foam acts as a cushion, allowing the sensor to compress under physical pressure. This compression changes the distance between electrodes, enabling the detection of pressure intensity, not just contact.
+* **Function:** The foam acts as a deformable cushion, allowing the sensor to adapt to the contact shape. Under load, the contact area expands, enabling the software to estimate interaction intensity through spatial signal integration.
 
 ![foam - Copy](https://github.com/user-attachments/assets/ef44ff74-2efa-40ac-b825-b2e1fd7578ec)
 
